@@ -1,0 +1,67 @@
+.dash-dropdown-dark .Select-control {
+    background-color: #FFFFFF !important;
+    border-color: #1B3A5C !important;
+    color: #000000 !important;
+}
+
+.dash-dropdown-dark .Select-menu-outer {
+    background-color: #112240 !important;
+    border-color: #1B3A5C !important;
+}
+
+.dash-dropdown-dark .Select-option {
+    background-color: #112240 !important;
+    color: #F0F4F8 !important;
+}
+
+.dash-dropdown-dark .Select-option:hover,
+.dash-dropdown-dark .Select-option.is-focused {
+    background-color: #1B3A5C !important;
+    color: #FFFFFF !important;
+}
+
+.dash-dropdown-dark .Select-value-label {
+    color: #000000 !important;
+}
+
+.dash-dropdown-dark .Select-multi-value-wrapper .Select-value {
+    background-color: #FFFFFF !important;
+    border: 1px solid #2E86DE !important;
+}
+
+.dash-dropdown-dark .Select-multi-value-wrapper .Select-value .Select-value-label {
+    color: #000000 !important;
+}
+
+.dash-dropdown-dark .Select-multi-value-wrapper .Select-value * {
+    color: #000000 !important;
+}
+
+.dash-dropdown-dark .Select-placeholder {
+    color: #777777 !important;
+}
+
+.dash-dropdown-dark .Select-arrow {
+    border-top-color: #555555 !important;
+}
+
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0A1628;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #1B3A5C;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #2E86DE;
+}
+
+body {
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+}

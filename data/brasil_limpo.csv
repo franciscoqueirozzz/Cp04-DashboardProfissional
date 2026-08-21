@@ -1,0 +1,105 @@
+Age,EdLevel,Employment,WorkExp,DevType,OrgSize,RemoteWork,Industry,LanguageHaveWorkedWith,DatabaseHaveWorkedWith,AISelect,AIAcc,AIAgents,JobSat,SalarioMensalBRL
+50,Associado,CLT,30,Data Engineer,10k+,Remoto,Software,Bash/Shell (all shells);HTML/CSS;JavaScript;PHP;Python;SQL,BigQuery;Databricks SQL;MariaDB;MySQL;Oracle;PostgreSQL;SQLite,Semanalmente,Neutro,Não usa,7,24249
+40,Cursando,CLT,17,Back-end,500–999,Remoto,Software,HTML/CSS;JavaScript;Python;SQL;TypeScript,Cloud Firestore;Dynamodb;Firebase Realtime Database;PostgreSQL,Diariamente,Desconfia muito,Semanalmente,5,19190
+40,Cursando,CLT,23,Data Engineer,1k–5k,Híbrido (flex),Governo,Bash/Shell (all shells);HTML/CSS;JavaScript;Python;SQL,Elasticsearch;MariaDB;Microsoft SQL Server;MySQL;Oracle;PostgreSQL;Redis;SQLite,Diariamente,Neutro,Não usa,9,11776
+21,Cursando,CLT,2,Desktop/Enterprise,20–99,Presencial,Software,Delphi;Java;Python;SQL,PostgreSQL,Diariamente,Confia,Planeja usar,8,3611
+40,Cursando,CLT,20,Desktop/Enterprise,500–999,Híbrido (flex),Software,Bash/Shell (all shells);C;C++;Groovy;HTML/CSS;Java;JavaScript;PowerShell;Python;Rust;SQL;TypeScript,Oracle,Diariamente,Neutro,Não usa,3,7850
+30,Cursando,CLT,12,Eng. Manager,< 20,Remoto,Fintech,HTML/CSS;JavaScript;PHP;Python;SQL;TypeScript,BigQuery;Dynamodb;MySQL;PostgreSQL;Redis;SQLite,Não usa,Desconfia muito,Não usa,9,13084
+21,Cursando,CLT,4,Full-stack,1k–5k,Presencial,Indústria,Dart;HTML/CSS;JavaScript;PHP;Python;TypeScript;Visual Basic (.Net),Oracle;PostgreSQL;SQLite,Semanalmente,Desconfia muito,Não usa,8,5757
+30,Associado,CLT,10,Back-end,10k+,Remoto,Software,Bash/Shell (all shells);Java;Kotlin;Lua;Python;SQL,PostgreSQL;SQLite,Diariamente,Neutro,Não usa,7,16573
+40,Associado,CLT,20,Back-end,20–99,Remoto,Internet/Telecom,Bash/Shell (all shells);C;C++;GDScript;Go;HTML/CSS;Lua;Python,MongoDB,Diariamente,Confia,Mensalmente,8,13607
+65,Cursando,Freelancer/PJ,50,Desktop/Enterprise,Só eu,Remoto,Software,C#;Delphi;Kotlin,Microsoft SQL Server,Mensalmente,Confia,Planeja usar,8,8723
+40,Cursando,Freelancer/PJ,20,Full-stack,< 20,Remoto,Fintech,Bash/Shell (all shells);HTML/CSS;JavaScript;PHP;Ruby;TypeScript,Dynamodb;Elasticsearch;MongoDB;MySQL;PostgreSQL;Redis;Supabase,Diariamente,Confia,Planeja usar,8,56697
+40,Pós/PhD,CLT,8,Arquiteto,100–499,À escolha,Software,Python,Databricks SQL;MongoDB;PostgreSQL,Não usa,Desconfia muito,Não usa,8,27214
+30,Ens. Médio,CLT,3,Embarcado,500–999,Remoto,Fintech,Bash/Shell (all shells);GDScript;Groovy;HTML/CSS;Java;JavaScript;Kotlin;PowerShell;SQL;TypeScript,Microsoft SQL Server;MongoDB;PostgreSQL;SQLite;Supabase,Não usa,Desconfia muito,Não usa,0,6193
+21,Ens. Médio,Estudante,2,Full-stack,20–99,À escolha,Software,Bash/Shell (all shells);C#;Go;Groovy;Java;JavaScript;Lua;PowerShell;TypeScript,MariaDB;Microsoft SQL Server;MySQL;Redis,Não usa,Desconfia muito,Não usa,6,2312
+40,Cursando,CLT,13,Back-end,100–499,Remoto,Banco/Finanças,C#;F#;PowerShell;SQL,Oracle,Não usa,Desconfia muito,Não usa,8,6280
+30,Cursando,CLT,15,Executivo,< 20,Remoto,Software,Bash/Shell (all shells);Dart;HTML/CSS;JavaScript;PowerShell;Python;SQL;TypeScript,Dynamodb;Elasticsearch;MariaDB;PostgreSQL,Não usa,Desconfia muito,Não usa,7,86250
+30,Cursando,CLT,5,Full-stack,< 20,Remoto,Outro,HTML/CSS;Java;JavaScript;Ruby;SQL;TypeScript,Cloud Firestore;Firebase Realtime Database;PostgreSQL;Redis,Semanalmente,Desconfia,Não usa,8,4187
+30,Cursando,CLT,10,Arquiteto,20–99,Remoto,Software,C#;Dart;SQL,Microsoft SQL Server;PostgreSQL,Mensalmente,Desconfia muito,Não usa,8,20097
+30,Ens. Médio,CLT,10,Arquiteto,5k–10k,À escolha,Banco/Finanças,C#;Go;HTML/CSS;JavaScript;MicroPython;PHP;Python;SQL;TypeScript,MySQL;PostgreSQL,Diariamente,Desconfia muito,Não usa,5,16747
+50,Associado,CLT,30,Arquiteto,500–999,Remoto,Software,C#;Visual Basic (.Net),Microsoft SQL Server,Diariamente,Neutro,Planeja usar,10,21806
+40,Cursando,CLT,13,Back-end,100–499,Remoto,Software,Elixir;HTML/CSS,PostgreSQL;SQLite,Não usa,Desconfia muito,Não usa,8,87226
+21,Ens. Médio,CLT,2,Full-stack,< 20,Presencial,Software,Bash/Shell (all shells);C;HTML/CSS;JavaScript;Lua;PHP;Python;Rust;SQL;TypeScript,Elasticsearch;MariaDB;MySQL;Redis;SQLite;Supabase,Mensalmente,Desconfia muito,Não usa,5,5757
+30,Cursando,CLT,3,Full-stack,< 20,Remoto,Software,HTML/CSS;JavaScript;PHP;TypeScript,MongoDB;PostgreSQL;Redis;SQLite,Diariamente,Desconfia,Diariamente,7,5233
+40,Cursando,CLT,17,Back-end,20–99,Remoto,Software,C#;Python,DuckDB;PostgreSQL,Diariamente,Neutro,Semanalmente,10,20097
+30,Cursando,CLT,5,Full-stack,20–99,Presencial,Software,HTML/CSS;JavaScript;PHP;SQL,MariaDB;MySQL,Diariamente,Desconfia,Planeja usar,4,3489
+30,Cursando,CLT,4,Back-end,20–99,Híbrido (presencial),Fintech,C#;Elixir;HTML/CSS;JavaScript,Cosmos DB;Microsoft SQL Server;Oracle;Redis;Clickhouse,Diariamente,Confia,Não usa,9,15701
+21,Outro,CLT,5,Back-end,500–999,Remoto,Fintech,Elixir;HTML/CSS;JavaScript;SQL;TypeScript,DuckDB;MySQL;PostgreSQL;Supabase,Diariamente,Desconfia,Diariamente,8,14654
+30,Cursando,CLT,10,Back-end,100–499,Remoto,Software,C#,Dynamodb;Microsoft SQL Server;Redis,Diariamente,Desconfia muito,Não usa,7,20062
+40,Associado,CLT,19,Full-stack,< 20,Remoto,Software,Bash/Shell (all shells);Go;HTML/CSS;JavaScript;Lua;PHP;SQL;TypeScript,Dynamodb;Elasticsearch;MariaDB;Microsoft SQL Server;MongoDB;MySQL;PostgreSQL;SQLite,Diariamente,Desconfia,Planeja usar,8,5757
+30,Ens. Médio,CLT,3,Full-stack,20–99,Híbrido (presencial),Software,Bash/Shell (all shells);C#;HTML/CSS;JavaScript;PowerShell;Python;Rust;SQL;TypeScript,Elasticsearch;Microsoft SQL Server;Redis;SQLite,Não usa,Desconfia muito,Não usa,9,7484
+30,Cursando,CLT,8,Front-end,20–99,Remoto,Software,HTML/CSS;JavaScript;TypeScript,SQLite,Não usa,Neutro,Não usa,9,8792
+40,Associado,CLT,25,Full-stack,500–999,Híbrido (presencial),Governo,Bash/Shell (all shells);HTML/CSS;Java;JavaScript;Lua;PHP;Python;SQL,Elasticsearch;H2;MariaDB;PostgreSQL;SQLite,Diariamente,Confia,Planeja usar,8,20934
+21,Cursando,CLT,4,Back-end,20–99,Presencial,Governo,HTML/CSS;JavaScript;PHP;Python;SQL,PostgreSQL,Semanalmente,Desconfia,Mensalmente,5,5659
+30,Associado,CLT,8,Back-end,20–99,Híbrido (presencial),Saúde,Bash/Shell (all shells);C#;JavaScript;PowerShell;Python;SQL;TypeScript,Cosmos DB;MariaDB;Microsoft SQL Server;MongoDB,Diariamente,Confia,Planeja usar,9,16224
+30,Pós/PhD,CLT,2,Full-stack,< 20,Híbrido (flex),Software,Bash/Shell (all shells);Go;HTML/CSS;Java;JavaScript;Python;Ruby;SQL;TypeScript,MySQL;Redis;SQLite,Diariamente,Confia,Só copilot,8,6978
+30,Associado,CLT,6,Full-stack,5k–10k,Remoto,Governo,Dart;HTML/CSS;Java;JavaScript;Python;SQL;TypeScript,Oracle;PostgreSQL,Diariamente,Neutro,Planeja usar,7,11514
+40,Associado,CLT,15,Back-end,1k–5k,Remoto,Software,Bash/Shell (all shells);Elixir;HTML/CSS;JavaScript;Lisp;SQL,PostgreSQL;Redis,Mensalmente,Neutro,Mensalmente,8,31750
+50,Associado,CLT,34,Arquiteto,500–999,Remoto,Varejo,HTML/CSS;Java;JavaScript;Python;TypeScript,MongoDB;MySQL;Oracle;SQLite,Diariamente,Neutro,Só copilot,7,13084
+30,Pós/PhD,CLT,8,Front-end,10k+,À escolha,Banco/Finanças,HTML/CSS;JavaScript,BigQuery;MySQL,Diariamente,Desconfia,Semanalmente,7,20149
+30,Pós/PhD,CLT,7,Back-end,100–499,Remoto,Internet/Telecom,C#;HTML/CSS;JavaScript;SQL,BigQuery;InfluxDB;MariaDB;Microsoft SQL Server;MySQL;PostgreSQL;Redis;SQLite,Diariamente,Desconfia,Diariamente,8,8374
+21,Ens. Médio,CLT,2,Full-stack,< 20,Presencial,Software,Bash/Shell (all shells);HTML/CSS;JavaScript;Python;SQL;TypeScript,MongoDB;PostgreSQL;Redis,Diariamente,Desconfia,Semanalmente,6,5233
+30,Cursando,CLT,17,Full-stack,< 20,Remoto,Software,C#;HTML/CSS;JavaScript;Python;Ruby;TypeScript,Elasticsearch;Microsoft SQL Server;MySQL;PostgreSQL;Redis;SQLite;Supabase;Amazon Redshift,Diariamente,Neutro,Diariamente,9,81993
+30,Ens. Médio,Freelancer/PJ,15,Full-stack,20–99,Remoto,Software,Bash/Shell (all shells);HTML/CSS;JavaScript;Ruby;SQL,Elasticsearch;PostgreSQL;Redis,Diariamente,Confia,Só copilot,8,95833
+30,Associado,CLT,8,Back-end,20–99,Remoto,Software,Bash/Shell (all shells);Go;JavaScript;Python;SQL,MySQL;PostgreSQL;Redis;SQLite,Diariamente,Neutro,Só copilot,9,23362
+40,Associado,CLT,21,Desktop/Enterprise,5k–10k,Remoto,Governo,C;C++;Go;Groovy;HTML/CSS;Java;JavaScript;Kotlin;Rust;SQL;TypeScript;Zig,H2;Oracle;PostgreSQL;SQLite,Não usa,Desconfia muito,Não usa,1,20550
+30,Associado,CLT,10,Mobile,100–499,Híbrido (flex),Software,SQL;Swift,SQLite,Diariamente,Desconfia,Só copilot,9,18056
+30,Cursando,CLT,3,Full-stack,20–99,Híbrido (presencial),Software,Bash/Shell (all shells);C;C++;HTML/CSS;Java;JavaScript;Kotlin;Lua;Perl;PowerShell;Python;SQL;TypeScript,Elasticsearch;PostgreSQL;Redis;SQLite,Semanalmente,Confia,Não usa,7,6280
+50,Cursando,CLT,25,Eng. Manager,20–99,Híbrido (flex),Transporte,Bash/Shell (all shells);C#;Go;HTML/CSS;JavaScript;Lua;MicroPython;PowerShell;Python;R;SQL,BigQuery;MariaDB;Microsoft SQL Server;MongoDB;MySQL;Oracle;PostgreSQL;Redis;SQLite,Diariamente,Confia,Só copilot,8,16015
+21,Cursando,CLT,2,Full-stack,500–999,Presencial,Governo,Ada;Assembly;Bash/Shell (all shells);C;C#;C++;Delphi;GDScript;HTML/CSS;Java;JavaScript;Lisp;Lua;PowerShell;Prolog;Python;SQL,Oracle;PostgreSQL,Mensalmente,Desconfia muito,Só copilot,10,8723
+30,Associado,CLT,11,Full-stack,100–499,Remoto,Software,Assembly;Bash/Shell (all shells);C;C#;C++;Groovy;HTML/CSS;Java;JavaScript;Kotlin;Lua;Perl;PHP;PowerShell;Python;R;SQL;TypeScript;VBA;Visual Basic (.Net),Dynamodb;Elasticsearch;Firebase Realtime Database;H2;MariaDB;Microsoft Access;Microsoft SQL Server;MongoDB;MySQL;PostgreSQL;Redis;SQLite,Semanalmente,Confia,Planeja usar,8,13607
+40,Cursando,CLT,18,Full-stack,100–499,Remoto,Outro,Bash/Shell (all shells);C;HTML/CSS;JavaScript;Python;Ruby;SQL;TypeScript,MySQL;PostgreSQL;Redis;Snowflake;SQLite,Diariamente,Desconfia muito,Não usa,7,76632
+21,Associado,CLT,3,Back-end,20–99,Remoto,Software,C#;SQL,Microsoft SQL Server;MongoDB;MySQL;PostgreSQL;Redis,Semanalmente,Confia,Planeja usar,9,2617
+40,Cursando,CLT,17,Eng. Manager,20–99,Remoto,Software,Bash/Shell (all shells);C#;HTML/CSS;JavaScript;Kotlin;PHP;PowerShell;Python;SQL;TypeScript;Visual Basic (.Net),Microsoft SQL Server;MongoDB;MySQL;PostgreSQL;SQLite,Diariamente,Neutro,Planeja usar,8,15701
+30,Ens. Médio,CLT,7,Full-stack,100–499,Presencial,Software,C#;HTML/CSS;Java;JavaScript;SQL;TypeScript;Visual Basic (.Net),Microsoft SQL Server,Mensalmente,Desconfia,Não usa,5,4972
+30,Cursando,CLT,3,Back-end,100–499,Remoto,Software,HTML/CSS;JavaScript;PHP;Python;SQL;TypeScript,MySQL;Oracle;Redis,Diariamente,Confia,Planeja usar,4,4361
+40,Ens. Médio,CLT,17,Full-stack,100–499,Remoto,Banco/Finanças,Bash/Shell (all shells);C#;HTML/CSS;JavaScript;PowerShell;Python;SQL;TypeScript,Microsoft SQL Server;PostgreSQL,Não usa,Desconfia muito,Não usa,8,52708
+30,Ens. Médio,CLT,3,Full-stack,20–99,Presencial,Outro,JavaScript;PHP,Microsoft SQL Server;MySQL;Redis;SQLite,Diariamente,Confia,Planeja usar,5,5233
+50,Pós/PhD,Freelancer/PJ,35,Desktop/Enterprise,20–99,Híbrido (presencial),Software,HTML/CSS;Java;JavaScript;Kotlin;PHP;Python;SQL,Microsoft SQL Server;MySQL,Mensalmente,Confia muito,Mensalmente,8,5233
+30,Associado,CLT,9,Full-stack,100–499,Remoto,Fintech,HTML/CSS;JavaScript;Ruby;SQL,Elasticsearch;PostgreSQL;Redis;Valkey,Não usa,Desconfia muito,Não usa,5,35588
+21,Ens. Médio,CLT,5,Full-stack,< 20,Remoto,Software,Dart;Elixir;Erlang;HTML/CSS;JavaScript;Ruby;SQL;TypeScript,DuckDB;Elasticsearch;MariaDB;PostgreSQL;Redis,Semanalmente,Confia,Mensalmente,8,10467
+30,Cursando,CLT,12,Back-end,20–99,Remoto,Banco/Finanças,C#;HTML/CSS;JavaScript;PHP;PowerShell;Python;SQL;TypeScript,Dynamodb;Elasticsearch;H2;MariaDB;Microsoft SQL Server;MongoDB;MySQL;Oracle;PostgreSQL;Redis;SQLite,Planeja usar,Desconfia,Só copilot,7,10886
+30,Associado,CLT,10,Full-stack,< 20,Remoto,Saúde,Bash/Shell (all shells);C++;HTML/CSS;Java;JavaScript;Kotlin;PHP;PowerShell;Python;Ruby;SQL;TypeScript,Microsoft SQL Server;MongoDB;MySQL;PostgreSQL;SQLite,Diariamente,Desconfia,Diariamente,8,23958
+30,Cursando,CLT,5,Data Engineer,5k–10k,Híbrido (flex),Varejo,Go;Groovy;HTML/CSS;Java;JavaScript;Python;SQL,BigQuery;Elasticsearch;MongoDB;MySQL,Diariamente,Confia,Diariamente,9,12212
+30,Associado,CLT,7,Embarcado,100–499,Híbrido (presencial),Fintech,Dart;Java;Kotlin,H2;PostgreSQL;SQLite,Mensalmente,Desconfia,Não usa,7,8723
+30,Outro,CLT,13,Back-end,1k–5k,Remoto,Software,HTML/CSS;Java;JavaScript;Python;SQL;TypeScript,BigQuery;Dynamodb;MongoDB;MySQL;PostgreSQL;Redis,Diariamente,Confia muito,Diariamente,9,12560
+30,Pós/PhD,CLT,8,Full-stack,100–499,À escolha,Governo,HTML/CSS;Java;JavaScript;PowerShell;Python;SQL,MongoDB;Oracle;PostgreSQL,Diariamente,Confia,Não usa,10,22679
+30,Ens. Médio,CLT,9,Back-end,1k–5k,Remoto,Varejo,Bash/Shell (all shells);Go;JavaScript;TypeScript,Cloud Firestore;MongoDB;PostgreSQL;Redis,Diariamente,Neutro,Diariamente,5,47917
+40,Cursando,CLT,12,Back-end,5k–10k,Remoto,Fintech,Bash/Shell (all shells);C#;HTML/CSS;JavaScript;SQL;TypeScript,Elasticsearch;Microsoft SQL Server;MongoDB;Redis;SQLite,Semanalmente,Neutro,Só copilot,7,24022
+21,Cursando,CLT,4,Back-end,100–499,Remoto,Software,Bash/Shell (all shells);Python;R;SQL,MySQL;PostgreSQL,Semanalmente,Neutro,Planeja usar,8,6280
+40,Cursando,CLT,20,Desktop/Enterprise,20–99,Presencial,Software,Bash/Shell (all shells);Delphi;Groovy;HTML/CSS;PHP;PowerShell;SQL,Firebase Realtime Database;MySQL;PostgreSQL,Mensalmente,Desconfia,Não usa,7,11339
+30,Ens. Médio,CLT,1,Front-end,100–499,Presencial,Software,C#;HTML/CSS;JavaScript;Visual Basic (.Net),Cloud Firestore;Firebase Realtime Database;Microsoft SQL Server;MongoDB,Mensalmente,Confia,Só copilot,8,2617
+21,Cursando,CLT,3,Full-stack,5k–10k,Remoto,Software,HTML/CSS;Java;JavaScript;PHP;Python;TypeScript,MongoDB;MySQL;Oracle;PostgreSQL,Semanalmente,Desconfia,Planeja usar,3,4396
+21,Cursando,Freelancer/PJ,3,Back-end,Só eu,Remoto,Software,C;C#;C++;Dart;Go;HTML/CSS;Java;JavaScript;Kotlin;Lua;PHP;Python;R;Ruby;Rust;SQL;TypeScript;Zig,Cloud Firestore;Firebase Realtime Database;H2;MariaDB;MySQL;Oracle;PostgreSQL;SQLite;Supabase,Diariamente,Desconfia,Não usa,7,1745
+21,Ens. Médio,CLT,6,Full-stack,5k–10k,Remoto,Software,C#;Delphi;Java;SQL;TypeScript,Microsoft SQL Server;Oracle;PostgreSQL;SQLite;Pocketbase,Semanalmente,Desconfia,Mensalmente,8,12212
+40,Cursando,Freelancer/PJ,19,Back-end,1k–5k,Remoto,Software,Bash/Shell (all shells);C#;HTML/CSS;JavaScript;PHP;PowerShell;SQL;TypeScript,Cosmos DB;Elasticsearch;MariaDB;Microsoft SQL Server;MongoDB;MySQL,Semanalmente,Neutro,Não usa,7,43125
+50,Associado,CLT,21,Arquiteto,500–999,Remoto,Software,C#;Delphi;HTML/CSS;JavaScript;PHP;PowerShell;Python;SQL;VBA;Visual Basic (.Net),Dynamodb;Microsoft Access;Microsoft SQL Server;MongoDB;MySQL;Oracle;PostgreSQL;Redis;SQLite;Amazon Redshift,Diariamente,Confia,Planeja usar,8,17009
+21,Cursando,CLT,2,Full-stack,10k+,Remoto,Banco/Finanças,Bash/Shell (all shells);C#;Go;HTML/CSS;Java;JavaScript;Ruby;SQL;TypeScript,Oracle;PostgreSQL,Diariamente,Confia muito,Não usa,4,3969
+50,Pós/PhD,CLT,20,Eng. Manager,1k–5k,Remoto,Fintech,Bash/Shell (all shells);C;C++;GDScript;Go;HTML/CSS;JavaScript;PHP;Python;SQL;TypeScript,Dynamodb;InfluxDB;MongoDB;MySQL;PostgreSQL;Redis,Diariamente,Neutro,Diariamente,10,26168
+30,Cursando,CLT,2,Full-stack,< 20,Híbrido (presencial),Software,C#;HTML/CSS;Java;JavaScript;PHP;Python;SQL,PostgreSQL;SQLite,Diariamente,Confia,Só copilot,5,2617
+21,Cursando,CLT,4,Front-end,< 20,Remoto,Saúde,Dart;GDScript;HTML/CSS;JavaScript;Python;SQL;TypeScript,PostgreSQL;Supabase,Diariamente,Neutro,Semanalmente,8,5233
+30,Cursando,Freelancer/PJ,7,Back-end,20–99,Remoto,Software,Bash/Shell (all shells);Go;PHP;Ruby;SQL,Elasticsearch;PostgreSQL;Redis;SQLite,Não usa,Desconfia muito,Diariamente,8,20934
+21,Ens. Médio,CLT,3,Back-end,5k–10k,Híbrido (presencial),Banco/Finanças,Bash/Shell (all shells);COBOL;HTML/CSS;Java;JavaScript;MATLAB;PowerShell;Python;SQL,IBM DB2;Redis,Diariamente,Confia,Diariamente,10,8723
+50,Cursando,Freelancer/PJ,30,Arquiteto,< 20,À escolha,Indústria,Bash/Shell (all shells);C;C#;C++;HTML/CSS;JavaScript;MicroPython;PHP;SQL;TypeScript;VBA,Microsoft SQL Server;SQLite,Diariamente,Neutro,Só copilot,8,20934
+30,Associado,CLT,12,Full-stack,1k–5k,Remoto,Outro,Bash/Shell (all shells);HTML/CSS;Java;JavaScript;SQL;TypeScript,Databricks SQL;Dynamodb;Elasticsearch;H2;MySQL;PostgreSQL;Redis;SQLite,Semanalmente,Neutro,Só copilot,8,26168
+21,Cursando,CLT,2,Full-stack,5k–10k,Híbrido (presencial),Banco/Finanças,Bash/Shell (all shells);C#;Go;HTML/CSS;JavaScript;PowerShell;Python;SQL;TypeScript,Dynamodb;PostgreSQL,Diariamente,Neutro,Mensalmente,8,6908
+40,Cursando,CLT,18,Full-stack,5k–10k,Híbrido (presencial),Outro,Bash/Shell (all shells);HTML/CSS;Java;JavaScript;PHP;PowerShell;Python;SQL;TypeScript,Databricks SQL;Dynamodb;MariaDB;MySQL;Redis,Diariamente,Confia,Só copilot,8,15701
+30,Associado,CLT,7,Back-end,100–499,Remoto,Banco/Finanças,Go;Python;SQL;TypeScript,PostgreSQL;Redis,Diariamente,Confia muito,Diariamente,8,21806
+30,Cursando,CLT,10,Back-end,10k+,Híbrido (flex),Varejo,Bash/Shell (all shells);Go;JavaScript;Python;SQL,Cassandra;MariaDB;MongoDB;MySQL,Não usa,Desconfia muito,Não usa,8,11339
+40,Cursando,CLT,9,Mobile,10k+,Remoto,Fintech,Bash/Shell (all shells);Dart;Swift,Firebase Realtime Database;SQLite,Semanalmente,Confia,Planeja usar,8,29221
+30,Cursando,CLT,10,Desktop/Enterprise,< 20,Híbrido (presencial),Software,Dart;Delphi;Java;SQL,Microsoft SQL Server,Diariamente,Confia,Só copilot,4,7327
+40,Cursando,CLT,19,Full-stack,< 20,Remoto,Software,Bash/Shell (all shells);HTML/CSS;JavaScript;Python;Rust;TypeScript,MongoDB;PostgreSQL;Redis,Não usa,Confia,Não usa,3,5931
+21,Outro,CLT,1,Full-stack,20–99,Presencial,TI/Sistemas,C#;HTML/CSS;JavaScript;SQL;Visual Basic (.Net),MySQL,Diariamente,Confia,Não usa,8,1919
+21,Cursando,CLT,4,Mobile,< 20,Presencial,Software,Dart;Delphi;Python;SQL,PostgreSQL;SQLite,Diariamente,Confia,Mensalmente,7,3518
+50,Associado,CLT,26,Arquiteto,10k+,À escolha,Banco/Finanças,HTML/CSS;JavaScript;PowerShell;Python;Rust;SQL;TypeScript,MariaDB;PostgreSQL;SQLite,Diariamente,Confia muito,Só copilot,9,12212
+30,Associado,CLT,14,Desktop/Enterprise,500–999,Remoto,Banco/Finanças,Delphi,Elasticsearch;MariaDB;Microsoft SQL Server;MongoDB;Oracle;PostgreSQL,Diariamente,Confia,Diariamente,3,15701
+30,Associado,CLT,14,Full-stack,20–99,Remoto,Software,HTML/CSS;JavaScript;PHP;Ruby;TypeScript,Elasticsearch;MariaDB;MySQL,Semanalmente,Neutro,Diariamente,8,26168
+50,Pós/PhD,CLT,7,Full-stack,10k+,Remoto,Software,HTML/CSS;JavaScript;TypeScript,MySQL;PostgreSQL;Supabase,Diariamente,Desconfia,Não usa,8,20934
+30,Associado,Freelancer/PJ,12,Front-end,< 20,Remoto,Banco/Finanças,C#;Dart;HTML/CSS;JavaScript;Kotlin;SQL;Swift;TypeScript;Visual Basic (.Net),Firebase Realtime Database;Microsoft SQL Server;MongoDB,Diariamente,Neutro,Diariamente,8,17445
+40,Associado,CLT,17,AI/ML,10k+,Remoto,Varejo,Bash/Shell (all shells);HTML/CSS;JavaScript;PHP;Python;SQL;TypeScript,Cosmos DB;IBM DB2;MongoDB;PostgreSQL;Redis,Diariamente,Confia,Só copilot,7,17445
+30,Cursando,CLT,20,Full-stack,< 20,À escolha,Outro,Bash/Shell (all shells);HTML/CSS;JavaScript;Lua;Python;Rust;SQL;TypeScript,Datomic;DuckDB;Dynamodb;PostgreSQL;Redis;SQLite;Supabase,Diariamente,Neutro,Planeja usar,7,19190
+40,Cursando,Freelancer/PJ,12,Back-end,Só eu,Remoto,Software,HTML/CSS;PHP;SQL,Elasticsearch;MariaDB;MySQL;Redis;Snowflake;SQLite,Diariamente,Desconfia muito,Só copilot,10,28261
+30,Cursando,CLT,13,Full-stack,20–99,Remoto,Fintech,Bash/Shell (all shells);Dart;HTML/CSS;Java;JavaScript;Python;Ruby;SQL;Swift;TypeScript,Cassandra;Dynamodb;Elasticsearch;MariaDB;MongoDB;MySQL;Neo4J;PostgreSQL;Redis;SQLite;Supabase,Diariamente,Confia,Semanalmente,10,45357
+21,Cursando,CLT,2,Back-end,100–499,Remoto,Software,Go;Java;Lua;Python;Rust,PostgreSQL,Não usa,Desconfia muito,Não usa,7,14741
+30,Cursando,CLT,3,Back-end,1k–5k,Remoto,Banco/Finanças,C#;SQL,Microsoft SQL Server;MongoDB;MySQL;PostgreSQL;Redis,Não usa,Desconfia muito,Não usa,9,13956
